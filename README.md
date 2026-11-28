@@ -6,6 +6,8 @@ Uma API em Python que recebe pedidos de admissão e desligamento em texto livre 
 
 O projeto foi desenvolvido com SDD (Spec-Driven Development), usando as skills de `.claude/skills/`, que vêm de `devfullcycle/mba-ia-videomax-harness-scaffold`. PRD, spec, plano, contrato e relatório de avaliação estão em [`docs/sdd/`](docs/sdd/README.md).
 
+Enunciado do exercício na plataforma Full Cycle: [Acesso na medida: a esteira de acessos da Nimbus](https://plataforma.fullcycle.com.br/courses/a091b0fe-a5c6-4287-a3d3-1ec61defcfd3/413/224/266/conteudos?projeto=70&fase=313).
+
 ## Arquitetura
 
 ### Visão geral
