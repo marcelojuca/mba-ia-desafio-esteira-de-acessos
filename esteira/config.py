@@ -13,7 +13,7 @@ PASTA_VAR = RAIZ / "var"
 BANCO_ESTEIRA = PASTA_VAR / "esteira.db"
 BANCO_SESSOES = PASTA_VAR / "esteira-sessoes.db"
 
-MODELO = os.environ.get("ESTEIRA_MODELO", "gemini-2.5-flash")
+MODELO = os.environ.get("ESTEIRA_MODELO", "gemini-3.5-flash")
 SISTEMAS_URL = os.environ.get("NIMBUS_SISTEMAS_URL", "http://localhost:8100").rstrip("/")
 DIRETORIO_URL = os.environ.get("NIMBUS_DIRETORIO_URL", "http://localhost:8765/mcp")
 API_HOST = os.environ.get("ESTEIRA_HOST", "127.0.0.1")
